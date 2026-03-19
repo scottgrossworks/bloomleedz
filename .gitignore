@@ -1,0 +1,19 @@
+node_modules/
+dist/
+
+# SQLite databases and journals
+*.sqlite
+*.sqlite-journal
+
+# Logs
+*.log
+
+# Build artifacts
+*.zip
+
+# Data exports
+*.csv
+
+# Secrets
+.env
+LLM_KEY.txt
